@@ -1,0 +1,4 @@
+import {ScrollView,Imagen,Stylesheet} from 'react-nativa-web';
+const imagenes()=> {
+    <Imagen source={require('../assets/img1.jpg')}/>
+}
